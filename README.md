@@ -1,16 +1,13 @@
-## Hi there 👋
+# SmartShielder
 
-<!--
-**smartshielder/smartshielder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Smart Contract Security Researcher & Auditor**  
+Solidity | EVM | DeFi Logic | Attack Vectors | Gas Optimization
 
-Here are some ideas to get you started:
+🚀 Focus Areas  
+- Smart contract auditing  
+- EVM-based vulnerability research  
+- Secure protocol design  
+- Automated + manual analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tools  
+Slither • Foundry • Echidna • Mythril • Tenderly • Hardhat
